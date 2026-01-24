@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Review Feedback – Coffee Corner</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="brand">
+      <div class="logo">☕</div>
+      <span>Coffee Corner</span>
+    </div>
+    <nav aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a class="active" href="feedback.html">Feedback</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container" style="max-width:600px">
+
+    <h1>Review Your Feedback</h1>
+    <p class="subtle">Please confirm or edit your feedback before submitting.</p>
+
+    <div class="card">
+      <p><strong>Name:</strong> <span id="name"></span></p>
+      <p><strong>Email:</strong> <span id="email"></span></p>
+      <p><strong>Feedback:</strong></p>
+      <p id="feedback"></p>
+    </div>
+
+    <div style="margin-top:20px">
+      <button onclick="history.back()" style="
+        background:#ccc;
+        border:none;
+        padding:10px 16px;
+        border-radius:8px;
+        font-weight:700;
+        cursor:pointer;
+      ">
+        Edit Feedback
+      </button>
+
+      <a href="feedback-success.html" style="
+        background:#D4A574;
+        color:#fff;
+        padding:12px 20px;
+        border-radius:8px;
+        font-weight:700;
+        margin-left:10px;
+        display:inline-block;
+        text-decoration:none;
+      ">
+        Confirm & Submit
+      </a>
+    </div>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-grid footer">
+      <div>
+        <h3>Coffee Corner</h3>
+        <p class="small">Your cozy escape for great coffee and genuine connections.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <p class="small">
+          <a href="menu.html">Menu</a> ·
+          <a href="services.html">Services</a> ·
+          <a href="about.html">About</a> ·
+          <a href="contact.html">Contact</a>
+        </p>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <p class="small">Mon–Fri: 6 AM–8 PM<br>Sat–Sun: 7 AM–9 PM</p>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <p class="small"><a href="#">Instagram</a> · <a href="#">Twitter</a></p>
+      </div>
+    </div>
+
+    <p class="small" style="text-align:center;margin-top:14px;opacity:.8">
+      © 2026 Coffee Corner. All rights reserved.
+    </p>
+  </div>
+</footer>
+
+<script>
+  const params = new URLSearchParams(window.location.search);
+  document.getElementById("name").textContent = params.get("name");
+  document.getElementById("email").textContent = params.get("email");
+  document.getElementById("feedback").textContent = params.get("feedback");
+</script>
+
+</body>
+</html>
